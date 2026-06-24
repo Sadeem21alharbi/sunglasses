@@ -1,0 +1,38 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'store/css/store.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="home-container">
+    <section class="hero">
+        <img src="{% static 'store/images/hero.jpg' %}" alt="صورة رئيسية" class="hero-img">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>مرحباً بكم في GlassyStyle</h1>
+            <p>اكتشفوا تشكيلتنا العصرية من النظارات الفاخرة</p>
+            <a href="{% url 'store:product_details' %}" class="btn-browse">تصفح المنتجات</a>
+        </div>
+    </section>
+
+    <section class="about-section">
+        <div class="about-card">
+            <h2>رؤيتنا</h2>
+            <p>بدأنا بطلبات بسيطة لنظارات استثنائية، واليوم نحن هنا لنقدم لك الأفضل عالمياً.</p>
+        </div>
+        <div class="about-card">
+            <h2>عن المؤسس</h2>
+            <p>شغفنا بدمج التكنولوجيا مع الموضة هو ما دفعنا لتأسيس GlassyStyle عام 2026.</p>
+        </div>
+    </section>
+
+    <section class="launch-section">
+        <div class="glass-effect">
+            <h2>احتفالنا بالافتتاح الكبير!</h2>
+            <p>خصومات حصرية تصل لـ 30% على التشكيلة الأولى بمناسبة انطلاق متجرنا الرقمي.</p>
+        </div>
+    </section>
+</div>
+{% endblock %}

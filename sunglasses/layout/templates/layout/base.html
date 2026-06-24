@@ -1,0 +1,54 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>متجر النظارات | GlassyStyle</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="{% static 'layout/css/style.css' %}">
+    {% block extra_css %}{% endblock %}
+</head>
+<body>
+
+    <header class="glass-nav">
+        <div class="logo">Glassy<span>Style</span></div>
+        <nav>
+            <ul>
+                <li><a href="{% url 'store:home' %}">الرئيسية</a></li>
+                <li><a href="{% url 'store:product_details' %}">المتجر</a></li>
+                <li><a href="{% url 'store:offers' %}">العروض</a></li>
+            </ul>
+        </nav>
+        <div class="nav-icons">
+            <a href="#"><i class="fas fa-search"></i></a>
+            <a href="#"><i class="fas fa-shopping-cart"></i></a>
+        </div>
+    </header>
+
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <h4>عن المتجر</h4>
+                <p>وجهتك الأولى للنظارات العصرية التي تجمع بين الأناقة والوضوح البصري.</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul>
+                    <li><a href="{% url 'store:faq' %}">الأسئلة الشائعة</a></li>
+                    <li><a href="{% url 'store:terms_condition' %}">سياسة الاستخدام</a></li>
+                    <li><a href="{% url 'store:privacy_policy' %}">سياسة الخصوصية</a></li>
+                    <li><a href="{% url 'store:contact' %}">تواصل معنا</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 جميع الحقوق محفوظة لمتجر GlassyStyle</p>
+        </div>
+    </footer>
+
+</body>
+</html>

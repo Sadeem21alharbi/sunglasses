@@ -1,0 +1,28 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'store/css/store.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="contact-container">
+    <div class="policy-box">
+        <h1>تواصل معنا</h1>
+        <p class="intro">يسعدنا سماع استفساراتكم واقتراحاتكم. فريقنا جاهز للرد عليكم دائماً.</p>
+
+        <form class="contact-form" method="POST">
+            {% csrf_token %}
+            <input type="text" placeholder="الاسم الكريم" required>
+            <input type="email" placeholder="البريد الإلكتروني" required>
+            <textarea placeholder="رسالتك..." rows="5" required></textarea>
+            <button type="submit">إرسال الرسالة</button>
+        </form>
+
+        <div class="contact-info">
+            <p><i class="fas fa-envelope"></i> support@glassystyle.com</p>
+            <p><i class="fas fa-phone"></i> +966 50 000 0000</p>
+        </div>
+    </div>
+</div>
+{% endblock %}

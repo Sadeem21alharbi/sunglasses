@@ -1,0 +1,77 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'store/css/store.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="product-page">
+    <h1 class="main-title">تشكيلة النظارات الحصرية</h1>
+
+    <div class="glasses-grid">
+        <div class="glass-card">
+            <img src="{% static 'store/images/g1.jpg' %}" alt="نظارة">
+            <h3>كلاسيك أسود</h3>
+            <p class="price">450 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g2.jpg' %}" alt="نظارة">
+            <h3>ذهبية عصرية</h3>
+            <p class="price">520 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g3.jpg' %}" alt="نظارة">
+            <h3>إطار شفاف</h3>
+            <p class="price">390 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g4.jpg' %}" alt="نظارة">
+            <h3>نظارة شمسية</h3>
+            <p class="price">600 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g5.jpg' %}" alt="نظارة">
+            <h3>أفياتور فضي</h3>
+            <p class="price">480 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g6.jpg' %}" alt="نظارة">
+            <h3>نظارة خشبية</h3>
+            <p class="price">550 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g7.jpg' %}" alt="نظارة">
+            <h3>كات آي (Cat Eye)</h3>
+            <p class="price">420 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g8.jpg' %}" alt="نظارة">
+            <h3>رياضية خفيفة</h3>
+            <p class="price">350 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+
+        <div class="glass-card">
+            <img src="{% static 'store/images/g9.jpg' %}" alt="نظارة">
+            <h3>كلاسيك بني</h3>
+            <p class="price">410 ر.س</p>
+            <button>تفاصيل</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

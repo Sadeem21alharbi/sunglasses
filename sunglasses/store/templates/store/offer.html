@@ -1,0 +1,47 @@
+{% extends 'layout/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'store/css/store.css' %}">
+{% endblock %}
+
+{% block content %}
+<div class="offers-container">
+    <div class="header-banner">
+        <h1>عروض الصيف الحصرية</h1>
+        <p>لا تفوت الفرصة، العروض تنتهي قريباً!</p>
+    </div>
+
+    <div class="offers-grid">
+        <div class="offer-card">
+            <span class="badge">خصم 50%</span>
+            <!-- <img src="{% static 'store/images/g1.png' %}" alt="عرض"> -->
+             <br>
+            <h3>النظارة الكلاسيكية</h3>
+            <p class="old-price">900 ر.س</p>
+            <p class="new-price">450 ر.س</p>
+            <button>اطلب الآن</button>
+        </div>
+
+        <div class="offer-card">
+            <span class="badge">اشترِ 1 واحصل على 1</span>
+            <!-- <img src="{% static 'store/images/g2.png' %}" alt="عرض"> -->
+            <br>
+            <h3>طقم النظارات الشمسية</h3>
+            <p class="old-price">1200 ر.س</p>
+            <p class="new-price">600 ر.س</p>
+            <button>اطلب الآن</button>
+        </div>
+
+        <div class="offer-card">
+            <span class="badge">خصم 30%</span>
+            <!-- <img src="{% static 'store/images/g3.png' %}" alt="عرض"> -->
+            <br>
+            <h3>إطار التيتانيوم</h3>
+            <p class="old-price">500 ر.س</p>
+            <p class="new-price">350 ر.س</p>
+            <button>اطلب الآن</button>
+        </div>
+    </div>
+</div>
+{% endblock %}
